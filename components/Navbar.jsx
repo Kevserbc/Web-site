@@ -84,7 +84,7 @@ export default function Navbar() {
                         initial={{ scale: 0.8, opacity: 0 }}
                         animate={{ scale: 1, opacity: 1 }}
                         transition={{ delay: 0.5, type: 'spring', stiffness: 200 }}
-                        href="/contact"
+                        href="https://wa.me/905354097233?text=Merhaba,%20teklif%20almak%20istiyorum." 
                         className={`${PRIMARY_COLOR} hover:bg-indigo-700 text-white px-5 py-2 rounded-full font-semibold shadow-lg shadow-indigo-500/50 transition-all duration-300`}
                     >
                         Teklif Al

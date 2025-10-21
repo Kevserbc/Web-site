@@ -6,7 +6,6 @@ import { ChevronLeft, ChevronRight, MapPin, Phone, Zap } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import { siteConfig } from "@/config/siteConfig";
 import Footer from "@/components/Footer";
-import ChatBubble from "@/components/ChatBubble";
 import Image from "next/image"; 
 
 // 💡 KURUMSAL VE KONTRASTLI RENK PALETİ
@@ -294,7 +293,7 @@ export default function HomePage() {
 
             {/* Footer - KOYU TEMA */}
             <Footer className={DARK_BG} />
-            <ChatBubble />
+           
         </div>
     );
 }

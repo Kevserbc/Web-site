@@ -2,17 +2,11 @@ export const siteConfig = {
     companyName: "Örnek Teknoloji A.Ş.",
     slogan: "Teknolojide Güvenin Adı",
     logo: "/images/logo.png",
-    
-    contact: {
-        title: "İletişim",
-        description: "Size en hızlı şekilde dönüş yapabilmemiz için aşağıdaki formu doldurabilir veya bizi doğrudan arayabilirsiniz.",
-    },
 
     menu: [
         { name: "Ana Sayfa", link: "/" },
         { name: "Hakkımızda", link: "/about" },
-        { name: "Şubelerimiz", link: "/subeler" },
-        { name: "İletişim", link: "/contact" },
+        { name: "Şubelerimiz", link: "/subeler" }
     ],
     
     heroSlides: [
